@@ -34,7 +34,7 @@
     "eslint-config-next": "16.2.12",
     "adm-zip": "^0.5.16",
     "shapefile": "^0.6.6",
-    "typescript": "^7.0.2",
+    "typescript": "^6.0.2",
     "vitest": "^4.0.0",
     "world-countries": "^5.1.0"
   }

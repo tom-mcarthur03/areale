@@ -22,7 +22,6 @@ type MemoryDatabase = {
 };
 
 declare global {
-  // eslint-disable-next-line no-var
   var __arealeMemoryDatabase: MemoryDatabase | undefined;
 }
 
@@ -187,7 +186,13 @@ export async function getLeaderboard(
     const ownIndex = currentPlayerHash ? ordered.findIndex((attempt) => attempt.playerHash === currentPlayerHash) : -1;
     return {
       entries,
-      currentPlayer: ownIndex >= 0 ? { ...entries[ownIndex], rank: ownIndex + 1 } : undefined,
+      currentPlayer: ownIndex >= 0 ? {
+        rank: ownIndex + 1,
+        nickname: ordered[ownIndex].nickname,
+        score: ordered[ownIndex].score,
+        completedAt: ordered[ownIndex].completedAt,
+        isCurrentPlayer: true,
+      } : undefined,
     };
   }
 
