@@ -1,0 +1,3787 @@
+[
+  {
+    "name": "Afghanistan",
+    "iso2": "AF",
+    "iso3": "AFG",
+    "worldBank": {
+      "code": "AFG",
+      "sourceName": "Afghanistan"
+    },
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "aliases": [
+      "AF",
+      "Afġānistān"
+    ],
+    "flagCode": "af",
+    "geometryKey": "AFG",
+    "facts": []
+  },
+  {
+    "name": "Albania",
+    "iso2": "AL",
+    "iso3": "ALB",
+    "worldBank": {
+      "code": "ALB",
+      "sourceName": "Albania"
+    },
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "aliases": [
+      "AL",
+      "Shqipëri",
+      "Shqipëria",
+      "Shqipnia"
+    ],
+    "flagCode": "al",
+    "geometryKey": "ALB",
+    "facts": []
+  },
+  {
+    "name": "Algeria",
+    "iso2": "DZ",
+    "iso3": "DZA",
+    "worldBank": {
+      "code": "DZA",
+      "sourceName": "Algeria"
+    },
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "aliases": [
+      "DZ",
+      "Dzayer",
+      "Algérie"
+    ],
+    "flagCode": "dz",
+    "geometryKey": "DZA",
+    "facts": []
+  },
+  {
+    "name": "Andorra",
+    "iso2": "AD",
+    "iso3": "AND",
+    "worldBank": {
+      "code": "AND",
+      "sourceName": "Andorra"
+    },
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "aliases": [
+      "AD",
+      "Principality of Andorra",
+      "Principat d'Andorra"
+    ],
+    "flagCode": "ad",
+    "geometryKey": "AND",
+    "facts": []
+  },
+  {
+    "name": "Angola",
+    "iso2": "AO",
+    "iso3": "AGO",
+    "worldBank": {
+      "code": "AGO",
+      "sourceName": "Angola"
+    },
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "aliases": [
+      "AO",
+      "República de Angola",
+      "ʁɛpublika de an'ɡɔla"
+    ],
+    "flagCode": "ao",
+    "geometryKey": "AGO",
+    "facts": []
+  },
+  {
+    "name": "Antigua and Barbuda",
+    "iso2": "AG",
+    "iso3": "ATG",
+    "worldBank": {
+      "code": "ATG",
+      "sourceName": "Antigua and Barbuda"
+    },
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "aliases": [
+      "AG"
+    ],
+    "flagCode": "ag",
+    "geometryKey": "ATG",
+    "facts": []
+  },
+  {
+    "name": "Argentina",
+    "iso2": "AR",
+    "iso3": "ARG",
+    "worldBank": {
+      "code": "ARG",
+      "sourceName": "Argentina"
+    },
+    "region": "Americas",
+    "subregion": "South America",
+    "aliases": [
+      "AR",
+      "Argentine Republic",
+      "República Argentina"
+    ],
+    "flagCode": "ar",
+    "geometryKey": "ARG",
+    "facts": []
+  },
+  {
+    "name": "Armenia",
+    "iso2": "AM",
+    "iso3": "ARM",
+    "worldBank": {
+      "code": "ARM",
+      "sourceName": "Armenia"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "AM",
+      "Hayastan",
+      "Republic of Armenia",
+      "Հայաստանի Հանրապետություն"
+    ],
+    "flagCode": "am",
+    "geometryKey": "ARM",
+    "facts": []
+  },
+  {
+    "name": "Australia",
+    "iso2": "AU",
+    "iso3": "AUS",
+    "worldBank": {
+      "code": "AUS",
+      "sourceName": "Australia"
+    },
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "aliases": [
+      "AU"
+    ],
+    "flagCode": "au",
+    "geometryKey": "AUS",
+    "facts": []
+  },
+  {
+    "name": "Austria",
+    "iso2": "AT",
+    "iso3": "AUT",
+    "worldBank": {
+      "code": "AUT",
+      "sourceName": "Austria"
+    },
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "aliases": [
+      "AT",
+      "Osterreich",
+      "Oesterreich"
+    ],
+    "flagCode": "at",
+    "geometryKey": "AUT",
+    "facts": []
+  },
+  {
+    "name": "Azerbaijan",
+    "iso2": "AZ",
+    "iso3": "AZE",
+    "worldBank": {
+      "code": "AZE",
+      "sourceName": "Azerbaijan"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "AZ",
+      "Republic of Azerbaijan",
+      "Azərbaycan Respublikası"
+    ],
+    "flagCode": "az",
+    "geometryKey": "AZE",
+    "facts": []
+  },
+  {
+    "name": "Bahamas",
+    "iso2": "BS",
+    "iso3": "BHS",
+    "worldBank": {
+      "code": "BHS",
+      "sourceName": "Bahamas, The"
+    },
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "aliases": [
+      "BS",
+      "Commonwealth of the Bahamas"
+    ],
+    "flagCode": "bs",
+    "geometryKey": "BHS",
+    "facts": []
+  },
+  {
+    "name": "Bahrain",
+    "iso2": "BH",
+    "iso3": "BHR",
+    "worldBank": {
+      "code": "BHR",
+      "sourceName": "Bahrain"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "BH",
+      "Kingdom of Bahrain",
+      "Mamlakat al-Baḥrayn"
+    ],
+    "flagCode": "bh",
+    "geometryKey": "BHR",
+    "facts": []
+  },
+  {
+    "name": "Bangladesh",
+    "iso2": "BD",
+    "iso3": "BGD",
+    "worldBank": {
+      "code": "BGD",
+      "sourceName": "Bangladesh"
+    },
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "aliases": [
+      "BD",
+      "People's Republic of Bangladesh",
+      "Gônôprôjatôntri Bangladesh"
+    ],
+    "flagCode": "bd",
+    "geometryKey": "BGD",
+    "facts": []
+  },
+  {
+    "name": "Barbados",
+    "iso2": "BB",
+    "iso3": "BRB",
+    "worldBank": {
+      "code": "BRB",
+      "sourceName": "Barbados"
+    },
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "aliases": [
+      "BB"
+    ],
+    "flagCode": "bb",
+    "geometryKey": "BRB",
+    "facts": []
+  },
+  {
+    "name": "Belarus",
+    "iso2": "BY",
+    "iso3": "BLR",
+    "worldBank": {
+      "code": "BLR",
+      "sourceName": "Belarus"
+    },
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "aliases": [
+      "BY",
+      "Bielaruś",
+      "Republic of Belarus",
+      "Белоруссия",
+      "Республика Белоруссия"
+    ],
+    "flagCode": "by",
+    "geometryKey": "BLR",
+    "facts": []
+  },
+  {
+    "name": "Belgium",
+    "iso2": "BE",
+    "iso3": "BEL",
+    "worldBank": {
+      "code": "BEL",
+      "sourceName": "Belgium"
+    },
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "aliases": [
+      "BE",
+      "België",
+      "Belgie",
+      "Belgien",
+      "Belgique",
+      "Kingdom of Belgium",
+      "Koninkrijk België",
+      "Royaume de Belgique",
+      "Königreich Belgien"
+    ],
+    "flagCode": "be",
+    "geometryKey": "BEL",
+    "facts": []
+  },
+  {
+    "name": "Belize",
+    "iso2": "BZ",
+    "iso3": "BLZ",
+    "worldBank": {
+      "code": "BLZ",
+      "sourceName": "Belize"
+    },
+    "region": "Americas",
+    "subregion": "Central America",
+    "aliases": [
+      "BZ"
+    ],
+    "flagCode": "bz",
+    "geometryKey": "BLZ",
+    "facts": []
+  },
+  {
+    "name": "Benin",
+    "iso2": "BJ",
+    "iso3": "BEN",
+    "worldBank": {
+      "code": "BEN",
+      "sourceName": "Benin"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "BJ",
+      "Republic of Benin",
+      "République du Bénin"
+    ],
+    "flagCode": "bj",
+    "geometryKey": "BEN",
+    "facts": []
+  },
+  {
+    "name": "Bhutan",
+    "iso2": "BT",
+    "iso3": "BTN",
+    "worldBank": {
+      "code": "BTN",
+      "sourceName": "Bhutan"
+    },
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "aliases": [
+      "BT",
+      "Kingdom of Bhutan"
+    ],
+    "flagCode": "bt",
+    "geometryKey": "BTN",
+    "facts": []
+  },
+  {
+    "name": "Bolivia",
+    "iso2": "BO",
+    "iso3": "BOL",
+    "worldBank": {
+      "code": "BOL",
+      "sourceName": "Bolivia"
+    },
+    "region": "Americas",
+    "subregion": "South America",
+    "aliases": [
+      "Bolivia, Plurinational State of",
+      "BO",
+      "Buliwya",
+      "Wuliwya",
+      "Plurinational State of Bolivia",
+      "Estado Plurinacional de Bolivia",
+      "Buliwya Mamallaqta",
+      "Wuliwya Suyu",
+      "Tetã Volívia"
+    ],
+    "flagCode": "bo",
+    "geometryKey": "BOL",
+    "facts": []
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "iso2": "BA",
+    "iso3": "BIH",
+    "worldBank": {
+      "code": "BIH",
+      "sourceName": "Bosnia and Herzegovina"
+    },
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "aliases": [
+      "BA",
+      "Bosnia-Herzegovina",
+      "Босна и Херцеговина"
+    ],
+    "flagCode": "ba",
+    "geometryKey": "BIH",
+    "facts": []
+  },
+  {
+    "name": "Botswana",
+    "iso2": "BW",
+    "iso3": "BWA",
+    "worldBank": {
+      "code": "BWA",
+      "sourceName": "Botswana"
+    },
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "aliases": [
+      "BW",
+      "Republic of Botswana",
+      "Lefatshe la Botswana"
+    ],
+    "flagCode": "bw",
+    "geometryKey": "BWA",
+    "facts": []
+  },
+  {
+    "name": "Brazil",
+    "iso2": "BR",
+    "iso3": "BRA",
+    "worldBank": {
+      "code": "BRA",
+      "sourceName": "Brazil"
+    },
+    "region": "Americas",
+    "subregion": "South America",
+    "aliases": [
+      "BR",
+      "Brasil",
+      "Federative Republic of Brazil",
+      "República Federativa do Brasil"
+    ],
+    "flagCode": "br",
+    "geometryKey": "BRA",
+    "facts": []
+  },
+  {
+    "name": "Brunei",
+    "iso2": "BN",
+    "iso3": "BRN",
+    "worldBank": {
+      "code": "BRN",
+      "sourceName": "Brunei Darussalam"
+    },
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "aliases": [
+      "Brunei Darussalam",
+      "BN",
+      "Nation of Brunei",
+      "the Abode of Peace"
+    ],
+    "flagCode": "bn",
+    "geometryKey": "BRN",
+    "facts": []
+  },
+  {
+    "name": "Bulgaria",
+    "iso2": "BG",
+    "iso3": "BGR",
+    "worldBank": {
+      "code": "BGR",
+      "sourceName": "Bulgaria"
+    },
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "aliases": [
+      "BG",
+      "Republic of Bulgaria",
+      "Република България"
+    ],
+    "flagCode": "bg",
+    "geometryKey": "BGR",
+    "facts": []
+  },
+  {
+    "name": "Burkina Faso",
+    "iso2": "BF",
+    "iso3": "BFA",
+    "worldBank": {
+      "code": "BFA",
+      "sourceName": "Burkina Faso"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "BF"
+    ],
+    "flagCode": "bf",
+    "geometryKey": "BFA",
+    "facts": []
+  },
+  {
+    "name": "Burundi",
+    "iso2": "BI",
+    "iso3": "BDI",
+    "worldBank": {
+      "code": "BDI",
+      "sourceName": "Burundi"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "BI",
+      "Republic of Burundi",
+      "Republika y'Uburundi",
+      "République du Burundi"
+    ],
+    "flagCode": "bi",
+    "geometryKey": "BDI",
+    "facts": []
+  },
+  {
+    "name": "Cabo Verde",
+    "iso2": "CV",
+    "iso3": "CPV",
+    "worldBank": {
+      "code": "CPV",
+      "sourceName": "Cabo Verde"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "Cape Verde",
+      "CV",
+      "Republic of Cabo Verde",
+      "República de Cabo Verde"
+    ],
+    "flagCode": "cv",
+    "geometryKey": "CPV",
+    "facts": []
+  },
+  {
+    "name": "Cambodia",
+    "iso2": "KH",
+    "iso3": "KHM",
+    "worldBank": {
+      "code": "KHM",
+      "sourceName": "Cambodia"
+    },
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "aliases": [
+      "KH",
+      "Kingdom of Cambodia"
+    ],
+    "flagCode": "kh",
+    "geometryKey": "KHM",
+    "facts": []
+  },
+  {
+    "name": "Cameroon",
+    "iso2": "CM",
+    "iso3": "CMR",
+    "worldBank": {
+      "code": "CMR",
+      "sourceName": "Cameroon"
+    },
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "aliases": [
+      "CM",
+      "Republic of Cameroon",
+      "République du Cameroun"
+    ],
+    "flagCode": "cm",
+    "geometryKey": "CMR",
+    "facts": []
+  },
+  {
+    "name": "Canada",
+    "iso2": "CA",
+    "iso3": "CAN",
+    "worldBank": {
+      "code": "CAN",
+      "sourceName": "Canada"
+    },
+    "region": "Americas",
+    "subregion": "North America",
+    "aliases": [
+      "CA"
+    ],
+    "flagCode": "ca",
+    "geometryKey": "CAN",
+    "facts": []
+  },
+  {
+    "name": "Central African Republic",
+    "iso2": "CF",
+    "iso3": "CAF",
+    "worldBank": {
+      "code": "CAF",
+      "sourceName": "Central African Republic"
+    },
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "aliases": [
+      "CF",
+      "République centrafricaine"
+    ],
+    "flagCode": "cf",
+    "geometryKey": "CAF",
+    "facts": []
+  },
+  {
+    "name": "Chad",
+    "iso2": "TD",
+    "iso3": "TCD",
+    "worldBank": {
+      "code": "TCD",
+      "sourceName": "Chad"
+    },
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "aliases": [
+      "TD",
+      "Tchad",
+      "Republic of Chad",
+      "République du Tchad"
+    ],
+    "flagCode": "td",
+    "geometryKey": "TCD",
+    "facts": []
+  },
+  {
+    "name": "Chile",
+    "iso2": "CL",
+    "iso3": "CHL",
+    "worldBank": {
+      "code": "CHL",
+      "sourceName": "Chile"
+    },
+    "region": "Americas",
+    "subregion": "South America",
+    "aliases": [
+      "CL",
+      "Republic of Chile",
+      "República de Chile"
+    ],
+    "flagCode": "cl",
+    "geometryKey": "CHL",
+    "facts": []
+  },
+  {
+    "name": "China",
+    "iso2": "CN",
+    "iso3": "CHN",
+    "worldBank": {
+      "code": "CHN",
+      "sourceName": "China"
+    },
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "aliases": [
+      "CN",
+      "Zhōngguó",
+      "Zhongguo",
+      "Zhonghua",
+      "People's Republic of China",
+      "中华人民共和国",
+      "Zhōnghuá Rénmín Gònghéguó"
+    ],
+    "flagCode": "cn",
+    "geometryKey": "CHN",
+    "facts": []
+  },
+  {
+    "name": "Colombia",
+    "iso2": "CO",
+    "iso3": "COL",
+    "worldBank": {
+      "code": "COL",
+      "sourceName": "Colombia"
+    },
+    "region": "Americas",
+    "subregion": "South America",
+    "aliases": [
+      "CO",
+      "Republic of Colombia",
+      "República de Colombia"
+    ],
+    "flagCode": "co",
+    "geometryKey": "COL",
+    "facts": []
+  },
+  {
+    "name": "Comoros",
+    "iso2": "KM",
+    "iso3": "COM",
+    "worldBank": {
+      "code": "COM",
+      "sourceName": "Comoros"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "KM",
+      "Union of the Comoros",
+      "Union des Comores",
+      "Udzima wa Komori",
+      "al-Ittiḥād al-Qumurī"
+    ],
+    "flagCode": "km",
+    "geometryKey": "COM",
+    "facts": []
+  },
+  {
+    "name": "Costa Rica",
+    "iso2": "CR",
+    "iso3": "CRI",
+    "worldBank": {
+      "code": "CRI",
+      "sourceName": "Costa Rica"
+    },
+    "region": "Americas",
+    "subregion": "Central America",
+    "aliases": [
+      "CR",
+      "Republic of Costa Rica",
+      "República de Costa Rica"
+    ],
+    "flagCode": "cr",
+    "geometryKey": "CRI",
+    "facts": []
+  },
+  {
+    "name": "Côte d’Ivoire",
+    "iso2": "CI",
+    "iso3": "CIV",
+    "worldBank": {
+      "code": "CIV",
+      "sourceName": "Cote d'Ivoire"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "Ivory Coast",
+      "Cote d'Ivoire",
+      "CI",
+      "Côte d'Ivoire",
+      "Republic of Côte d'Ivoire",
+      "République de Côte d'Ivoire"
+    ],
+    "flagCode": "ci",
+    "geometryKey": "CIV",
+    "facts": []
+  },
+  {
+    "name": "Croatia",
+    "iso2": "HR",
+    "iso3": "HRV",
+    "worldBank": {
+      "code": "HRV",
+      "sourceName": "Croatia"
+    },
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "aliases": [
+      "HR",
+      "Hrvatska",
+      "Republic of Croatia",
+      "Republika Hrvatska"
+    ],
+    "flagCode": "hr",
+    "geometryKey": "HRV",
+    "facts": []
+  },
+  {
+    "name": "Cuba",
+    "iso2": "CU",
+    "iso3": "CUB",
+    "worldBank": {
+      "code": "CUB",
+      "sourceName": "Cuba"
+    },
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "aliases": [
+      "CU",
+      "Republic of Cuba",
+      "República de Cuba"
+    ],
+    "flagCode": "cu",
+    "geometryKey": "CUB",
+    "facts": []
+  },
+  {
+    "name": "Cyprus",
+    "iso2": "CY",
+    "iso3": "CYP",
+    "worldBank": {
+      "code": "CYP",
+      "sourceName": "Cyprus"
+    },
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "aliases": [
+      "CY",
+      "Kýpros",
+      "Kıbrıs",
+      "Republic of Cyprus",
+      "Κυπριακή Δημοκρατία",
+      "Kıbrıs Cumhuriyeti"
+    ],
+    "flagCode": "cy",
+    "geometryKey": "CYP",
+    "facts": []
+  },
+  {
+    "name": "Czechia",
+    "iso2": "CZ",
+    "iso3": "CZE",
+    "worldBank": {
+      "code": "CZE",
+      "sourceName": "Czechia"
+    },
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "aliases": [
+      "Czech Republic",
+      "CZ",
+      "Česká republika",
+      "Česko"
+    ],
+    "flagCode": "cz",
+    "geometryKey": "CZE",
+    "facts": []
+  },
+  {
+    "name": "Democratic Republic of the Congo",
+    "iso2": "CD",
+    "iso3": "COD",
+    "worldBank": {
+      "code": "COD",
+      "sourceName": "Congo, Dem. Rep."
+    },
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "aliases": [
+      "DR Congo",
+      "DRC",
+      "Congo-Kinshasa",
+      "CD",
+      "Congo, the Democratic Republic of the",
+      "Democratic Republic of Congo"
+    ],
+    "flagCode": "cd",
+    "geometryKey": "COD",
+    "facts": []
+  },
+  {
+    "name": "Denmark",
+    "iso2": "DK",
+    "iso3": "DNK",
+    "worldBank": {
+      "code": "DNK",
+      "sourceName": "Denmark"
+    },
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "aliases": [
+      "DK",
+      "Danmark",
+      "Kingdom of Denmark",
+      "Kongeriget Danmark"
+    ],
+    "flagCode": "dk",
+    "geometryKey": "DNK",
+    "facts": []
+  },
+  {
+    "name": "Djibouti",
+    "iso2": "DJ",
+    "iso3": "DJI",
+    "worldBank": {
+      "code": "DJI",
+      "sourceName": "Djibouti"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "DJ",
+      "Jabuuti",
+      "Gabuuti",
+      "Republic of Djibouti",
+      "République de Djibouti",
+      "Gabuutih Ummuuno",
+      "Jamhuuriyadda Jabuuti"
+    ],
+    "flagCode": "dj",
+    "geometryKey": "DJI",
+    "facts": []
+  },
+  {
+    "name": "Dominica",
+    "iso2": "DM",
+    "iso3": "DMA",
+    "worldBank": {
+      "code": "DMA",
+      "sourceName": "Dominica"
+    },
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "aliases": [
+      "DM",
+      "Dominique",
+      "Wai‘tu kubuli",
+      "Commonwealth of Dominica"
+    ],
+    "flagCode": "dm",
+    "geometryKey": "DMA",
+    "facts": []
+  },
+  {
+    "name": "Dominican Republic",
+    "iso2": "DO",
+    "iso3": "DOM",
+    "worldBank": {
+      "code": "DOM",
+      "sourceName": "Dominican Republic"
+    },
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "aliases": [
+      "DO"
+    ],
+    "flagCode": "do",
+    "geometryKey": "DOM",
+    "facts": []
+  },
+  {
+    "name": "Ecuador",
+    "iso2": "EC",
+    "iso3": "ECU",
+    "worldBank": {
+      "code": "ECU",
+      "sourceName": "Ecuador"
+    },
+    "region": "Americas",
+    "subregion": "South America",
+    "aliases": [
+      "EC",
+      "Republic of Ecuador",
+      "República del Ecuador"
+    ],
+    "flagCode": "ec",
+    "geometryKey": "ECU",
+    "facts": []
+  },
+  {
+    "name": "Egypt",
+    "iso2": "EG",
+    "iso3": "EGY",
+    "worldBank": {
+      "code": "EGY",
+      "sourceName": "Egypt, Arab Rep."
+    },
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "aliases": [
+      "EG",
+      "Arab Republic of Egypt"
+    ],
+    "flagCode": "eg",
+    "geometryKey": "EGY",
+    "facts": []
+  },
+  {
+    "name": "El Salvador",
+    "iso2": "SV",
+    "iso3": "SLV",
+    "worldBank": {
+      "code": "SLV",
+      "sourceName": "El Salvador"
+    },
+    "region": "Americas",
+    "subregion": "Central America",
+    "aliases": [
+      "SV",
+      "Republic of El Salvador",
+      "República de El Salvador"
+    ],
+    "flagCode": "sv",
+    "geometryKey": "SLV",
+    "facts": []
+  },
+  {
+    "name": "Equatorial Guinea",
+    "iso2": "GQ",
+    "iso3": "GNQ",
+    "worldBank": {
+      "code": "GNQ",
+      "sourceName": "Equatorial Guinea"
+    },
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "aliases": [
+      "GQ",
+      "Republic of Equatorial Guinea",
+      "República de Guinea Ecuatorial",
+      "République de Guinée équatoriale",
+      "República da Guiné Equatorial"
+    ],
+    "flagCode": "gq",
+    "geometryKey": "GNQ",
+    "facts": []
+  },
+  {
+    "name": "Eritrea",
+    "iso2": "ER",
+    "iso3": "ERI",
+    "worldBank": {
+      "code": "ERI",
+      "sourceName": "Eritrea"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "ER",
+      "State of Eritrea",
+      "ሃገረ ኤርትራ",
+      "Dawlat Iritriyá",
+      "ʾErtrā",
+      "Iritriyā"
+    ],
+    "flagCode": "er",
+    "geometryKey": "ERI",
+    "facts": []
+  },
+  {
+    "name": "Estonia",
+    "iso2": "EE",
+    "iso3": "EST",
+    "worldBank": {
+      "code": "EST",
+      "sourceName": "Estonia"
+    },
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "aliases": [
+      "EE",
+      "Eesti",
+      "Republic of Estonia",
+      "Eesti Vabariik"
+    ],
+    "flagCode": "ee",
+    "geometryKey": "EST",
+    "facts": []
+  },
+  {
+    "name": "Eswatini",
+    "iso2": "SZ",
+    "iso3": "SWZ",
+    "worldBank": {
+      "code": "SWZ",
+      "sourceName": "Eswatini"
+    },
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "aliases": [
+      "Swaziland",
+      "SZ",
+      "weSwatini",
+      "Swatini",
+      "Ngwane",
+      "Kingdom of Eswatini",
+      "Umbuso weSwatini"
+    ],
+    "flagCode": "sz",
+    "geometryKey": "SWZ",
+    "facts": []
+  },
+  {
+    "name": "Ethiopia",
+    "iso2": "ET",
+    "iso3": "ETH",
+    "worldBank": {
+      "code": "ETH",
+      "sourceName": "Ethiopia"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "ET",
+      "ʾĪtyōṗṗyā",
+      "Federal Democratic Republic of Ethiopia",
+      "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ"
+    ],
+    "flagCode": "et",
+    "geometryKey": "ETH",
+    "facts": []
+  },
+  {
+    "name": "Fiji",
+    "iso2": "FJ",
+    "iso3": "FJI",
+    "worldBank": {
+      "code": "FJI",
+      "sourceName": "Fiji"
+    },
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "aliases": [
+      "FJ",
+      "Viti",
+      "Republic of Fiji",
+      "Matanitu ko Viti",
+      "Fijī Gaṇarājya"
+    ],
+    "flagCode": "fj",
+    "geometryKey": "FJI",
+    "facts": []
+  },
+  {
+    "name": "Finland",
+    "iso2": "FI",
+    "iso3": "FIN",
+    "worldBank": {
+      "code": "FIN",
+      "sourceName": "Finland"
+    },
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "aliases": [
+      "FI",
+      "Suomi",
+      "Republic of Finland",
+      "Suomen tasavalta",
+      "Republiken Finland"
+    ],
+    "flagCode": "fi",
+    "geometryKey": "FIN",
+    "facts": []
+  },
+  {
+    "name": "France",
+    "iso2": "FR",
+    "iso3": "FRA",
+    "worldBank": {
+      "code": "FRA",
+      "sourceName": "France"
+    },
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "aliases": [
+      "FR",
+      "French Republic",
+      "République française"
+    ],
+    "flagCode": "fr",
+    "geometryKey": "FRA",
+    "facts": []
+  },
+  {
+    "name": "Gabon",
+    "iso2": "GA",
+    "iso3": "GAB",
+    "worldBank": {
+      "code": "GAB",
+      "sourceName": "Gabon"
+    },
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "aliases": [
+      "GA",
+      "Gabonese Republic",
+      "République Gabonaise"
+    ],
+    "flagCode": "ga",
+    "geometryKey": "GAB",
+    "facts": []
+  },
+  {
+    "name": "Gambia",
+    "iso2": "GM",
+    "iso3": "GMB",
+    "worldBank": {
+      "code": "GMB",
+      "sourceName": "Gambia, The"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "GM",
+      "Republic of the Gambia"
+    ],
+    "flagCode": "gm",
+    "geometryKey": "GMB",
+    "facts": []
+  },
+  {
+    "name": "Georgia",
+    "iso2": "GE",
+    "iso3": "GEO",
+    "worldBank": {
+      "code": "GEO",
+      "sourceName": "Georgia"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "GE",
+      "Sakartvelo"
+    ],
+    "flagCode": "ge",
+    "geometryKey": "GEO",
+    "facts": []
+  },
+  {
+    "name": "Germany",
+    "iso2": "DE",
+    "iso3": "DEU",
+    "worldBank": {
+      "code": "DEU",
+      "sourceName": "Germany"
+    },
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "aliases": [
+      "DE",
+      "Federal Republic of Germany",
+      "Bundesrepublik Deutschland"
+    ],
+    "flagCode": "de",
+    "geometryKey": "DEU",
+    "facts": []
+  },
+  {
+    "name": "Ghana",
+    "iso2": "GH",
+    "iso3": "GHA",
+    "worldBank": {
+      "code": "GHA",
+      "sourceName": "Ghana"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "GH"
+    ],
+    "flagCode": "gh",
+    "geometryKey": "GHA",
+    "facts": []
+  },
+  {
+    "name": "Greece",
+    "iso2": "GR",
+    "iso3": "GRC",
+    "worldBank": {
+      "code": "GRC",
+      "sourceName": "Greece"
+    },
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "aliases": [
+      "GR",
+      "Elláda",
+      "Hellenic Republic",
+      "Ελληνική Δημοκρατία"
+    ],
+    "flagCode": "gr",
+    "geometryKey": "GRC",
+    "facts": []
+  },
+  {
+    "name": "Grenada",
+    "iso2": "GD",
+    "iso3": "GRD",
+    "worldBank": {
+      "code": "GRD",
+      "sourceName": "Grenada"
+    },
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "aliases": [
+      "GD"
+    ],
+    "flagCode": "gd",
+    "geometryKey": "GRD",
+    "facts": []
+  },
+  {
+    "name": "Guatemala",
+    "iso2": "GT",
+    "iso3": "GTM",
+    "worldBank": {
+      "code": "GTM",
+      "sourceName": "Guatemala"
+    },
+    "region": "Americas",
+    "subregion": "Central America",
+    "aliases": [
+      "GT"
+    ],
+    "flagCode": "gt",
+    "geometryKey": "GTM",
+    "facts": []
+  },
+  {
+    "name": "Guinea",
+    "iso2": "GN",
+    "iso3": "GIN",
+    "worldBank": {
+      "code": "GIN",
+      "sourceName": "Guinea"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "GN",
+      "Republic of Guinea",
+      "République de Guinée"
+    ],
+    "flagCode": "gn",
+    "geometryKey": "GIN",
+    "facts": []
+  },
+  {
+    "name": "Guinea-Bissau",
+    "iso2": "GW",
+    "iso3": "GNB",
+    "worldBank": {
+      "code": "GNB",
+      "sourceName": "Guinea-Bissau"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "GW",
+      "Republic of Guinea-Bissau",
+      "República da Guiné-Bissau"
+    ],
+    "flagCode": "gw",
+    "geometryKey": "GNB",
+    "facts": []
+  },
+  {
+    "name": "Guyana",
+    "iso2": "GY",
+    "iso3": "GUY",
+    "worldBank": {
+      "code": "GUY",
+      "sourceName": "Guyana"
+    },
+    "region": "Americas",
+    "subregion": "South America",
+    "aliases": [
+      "GY",
+      "Co-operative Republic of Guyana"
+    ],
+    "flagCode": "gy",
+    "geometryKey": "GUY",
+    "facts": []
+  },
+  {
+    "name": "Haiti",
+    "iso2": "HT",
+    "iso3": "HTI",
+    "worldBank": {
+      "code": "HTI",
+      "sourceName": "Haiti"
+    },
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "aliases": [
+      "HT",
+      "Republic of Haiti",
+      "République d'Haïti",
+      "Repiblik Ayiti"
+    ],
+    "flagCode": "ht",
+    "geometryKey": "HTI",
+    "facts": []
+  },
+  {
+    "name": "Honduras",
+    "iso2": "HN",
+    "iso3": "HND",
+    "worldBank": {
+      "code": "HND",
+      "sourceName": "Honduras"
+    },
+    "region": "Americas",
+    "subregion": "Central America",
+    "aliases": [
+      "HN",
+      "Republic of Honduras",
+      "República de Honduras"
+    ],
+    "flagCode": "hn",
+    "geometryKey": "HND",
+    "facts": []
+  },
+  {
+    "name": "Hungary",
+    "iso2": "HU",
+    "iso3": "HUN",
+    "worldBank": {
+      "code": "HUN",
+      "sourceName": "Hungary"
+    },
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "aliases": [
+      "HU"
+    ],
+    "flagCode": "hu",
+    "geometryKey": "HUN",
+    "facts": []
+  },
+  {
+    "name": "Iceland",
+    "iso2": "IS",
+    "iso3": "ISL",
+    "worldBank": {
+      "code": "ISL",
+      "sourceName": "Iceland"
+    },
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "aliases": [
+      "IS",
+      "Island",
+      "Republic of Iceland",
+      "Lýðveldið Ísland"
+    ],
+    "flagCode": "is",
+    "geometryKey": "ISL",
+    "facts": []
+  },
+  {
+    "name": "India",
+    "iso2": "IN",
+    "iso3": "IND",
+    "worldBank": {
+      "code": "IND",
+      "sourceName": "India"
+    },
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "aliases": [
+      "IN",
+      "Bhārat",
+      "Republic of India",
+      "Bharat Ganrajya",
+      "இந்தியா"
+    ],
+    "flagCode": "in",
+    "geometryKey": "IND",
+    "facts": []
+  },
+  {
+    "name": "Indonesia",
+    "iso2": "ID",
+    "iso3": "IDN",
+    "worldBank": {
+      "code": "IDN",
+      "sourceName": "Indonesia"
+    },
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "aliases": [
+      "ID",
+      "Republic of Indonesia",
+      "Republik Indonesia"
+    ],
+    "flagCode": "id",
+    "geometryKey": "IDN",
+    "facts": []
+  },
+  {
+    "name": "Iran",
+    "iso2": "IR",
+    "iso3": "IRN",
+    "worldBank": {
+      "code": "IRN",
+      "sourceName": "Iran, Islamic Rep."
+    },
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "aliases": [
+      "IR",
+      "Islamic Republic of Iran",
+      "Iran, Islamic Republic of",
+      "Jomhuri-ye Eslāmi-ye Irān"
+    ],
+    "flagCode": "ir",
+    "geometryKey": "IRN",
+    "facts": []
+  },
+  {
+    "name": "Iraq",
+    "iso2": "IQ",
+    "iso3": "IRQ",
+    "worldBank": {
+      "code": "IRQ",
+      "sourceName": "Iraq"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "IQ",
+      "Republic of Iraq",
+      "Jumhūriyyat al-‘Irāq"
+    ],
+    "flagCode": "iq",
+    "geometryKey": "IRQ",
+    "facts": []
+  },
+  {
+    "name": "Ireland",
+    "iso2": "IE",
+    "iso3": "IRL",
+    "worldBank": {
+      "code": "IRL",
+      "sourceName": "Ireland"
+    },
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "aliases": [
+      "IE",
+      "Éire",
+      "Republic of Ireland",
+      "Poblacht na hÉireann"
+    ],
+    "flagCode": "ie",
+    "geometryKey": "IRL",
+    "facts": []
+  },
+  {
+    "name": "Israel",
+    "iso2": "IL",
+    "iso3": "ISR",
+    "worldBank": {
+      "code": "ISR",
+      "sourceName": "Israel"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "IL",
+      "State of Israel",
+      "Medīnat Yisrā'el"
+    ],
+    "flagCode": "il",
+    "geometryKey": "ISR",
+    "facts": []
+  },
+  {
+    "name": "Italy",
+    "iso2": "IT",
+    "iso3": "ITA",
+    "worldBank": {
+      "code": "ITA",
+      "sourceName": "Italy"
+    },
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "aliases": [
+      "IT",
+      "Italian Republic",
+      "Repubblica italiana"
+    ],
+    "flagCode": "it",
+    "geometryKey": "ITA",
+    "facts": []
+  },
+  {
+    "name": "Jamaica",
+    "iso2": "JM",
+    "iso3": "JAM",
+    "worldBank": {
+      "code": "JAM",
+      "sourceName": "Jamaica"
+    },
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "aliases": [
+      "JM"
+    ],
+    "flagCode": "jm",
+    "geometryKey": "JAM",
+    "facts": []
+  },
+  {
+    "name": "Japan",
+    "iso2": "JP",
+    "iso3": "JPN",
+    "worldBank": {
+      "code": "JPN",
+      "sourceName": "Japan"
+    },
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "aliases": [
+      "JP",
+      "Nippon",
+      "Nihon"
+    ],
+    "flagCode": "jp",
+    "geometryKey": "JPN",
+    "facts": []
+  },
+  {
+    "name": "Jordan",
+    "iso2": "JO",
+    "iso3": "JOR",
+    "worldBank": {
+      "code": "JOR",
+      "sourceName": "Jordan"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "JO",
+      "Hashemite Kingdom of Jordan",
+      "al-Mamlakah al-Urdunīyah al-Hāshimīyah"
+    ],
+    "flagCode": "jo",
+    "geometryKey": "JOR",
+    "facts": []
+  },
+  {
+    "name": "Kazakhstan",
+    "iso2": "KZ",
+    "iso3": "KAZ",
+    "worldBank": {
+      "code": "KAZ",
+      "sourceName": "Kazakhstan"
+    },
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "aliases": [
+      "KZ",
+      "Qazaqstan",
+      "Казахстан",
+      "Republic of Kazakhstan",
+      "Қазақстан Республикасы",
+      "Qazaqstan Respublïkası",
+      "Республика Казахстан",
+      "Respublika Kazakhstan"
+    ],
+    "flagCode": "kz",
+    "geometryKey": "KAZ",
+    "facts": []
+  },
+  {
+    "name": "Kenya",
+    "iso2": "KE",
+    "iso3": "KEN",
+    "worldBank": {
+      "code": "KEN",
+      "sourceName": "Kenya"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "KE",
+      "Republic of Kenya",
+      "Jamhuri ya Kenya"
+    ],
+    "flagCode": "ke",
+    "geometryKey": "KEN",
+    "facts": []
+  },
+  {
+    "name": "Kiribati",
+    "iso2": "KI",
+    "iso3": "KIR",
+    "worldBank": {
+      "code": "KIR",
+      "sourceName": "Kiribati"
+    },
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "aliases": [
+      "KI",
+      "Republic of Kiribati",
+      "Ribaberiki Kiribati"
+    ],
+    "flagCode": "ki",
+    "geometryKey": "KIR",
+    "facts": []
+  },
+  {
+    "name": "Kuwait",
+    "iso2": "KW",
+    "iso3": "KWT",
+    "worldBank": {
+      "code": "KWT",
+      "sourceName": "Kuwait"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "KW",
+      "State of Kuwait",
+      "Dawlat al-Kuwait"
+    ],
+    "flagCode": "kw",
+    "geometryKey": "KWT",
+    "facts": []
+  },
+  {
+    "name": "Kyrgyzstan",
+    "iso2": "KG",
+    "iso3": "KGZ",
+    "worldBank": {
+      "code": "KGZ",
+      "sourceName": "Kyrgyz Republic"
+    },
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "aliases": [
+      "KG",
+      "Киргизия",
+      "Kyrgyz Republic",
+      "Кыргыз Республикасы",
+      "Kyrgyz Respublikasy"
+    ],
+    "flagCode": "kg",
+    "geometryKey": "KGZ",
+    "facts": []
+  },
+  {
+    "name": "Laos",
+    "iso2": "LA",
+    "iso3": "LAO",
+    "worldBank": {
+      "code": "LAO",
+      "sourceName": "Lao PDR"
+    },
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "aliases": [
+      "Lao PDR",
+      "LA",
+      "Lao",
+      "Lao People's Democratic Republic",
+      "Sathalanalat Paxathipatai Paxaxon Lao"
+    ],
+    "flagCode": "la",
+    "geometryKey": "LAO",
+    "facts": []
+  },
+  {
+    "name": "Latvia",
+    "iso2": "LV",
+    "iso3": "LVA",
+    "worldBank": {
+      "code": "LVA",
+      "sourceName": "Latvia"
+    },
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "aliases": [
+      "LV",
+      "Republic of Latvia",
+      "Latvijas Republika"
+    ],
+    "flagCode": "lv",
+    "geometryKey": "LVA",
+    "facts": []
+  },
+  {
+    "name": "Lebanon",
+    "iso2": "LB",
+    "iso3": "LBN",
+    "worldBank": {
+      "code": "LBN",
+      "sourceName": "Lebanon"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "LB",
+      "Lebanese Republic",
+      "Al-Jumhūrīyah Al-Libnānīyah"
+    ],
+    "flagCode": "lb",
+    "geometryKey": "LBN",
+    "facts": []
+  },
+  {
+    "name": "Lesotho",
+    "iso2": "LS",
+    "iso3": "LSO",
+    "worldBank": {
+      "code": "LSO",
+      "sourceName": "Lesotho"
+    },
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "aliases": [
+      "LS",
+      "Kingdom of Lesotho",
+      "Muso oa Lesotho"
+    ],
+    "flagCode": "ls",
+    "geometryKey": "LSO",
+    "facts": []
+  },
+  {
+    "name": "Liberia",
+    "iso2": "LR",
+    "iso3": "LBR",
+    "worldBank": {
+      "code": "LBR",
+      "sourceName": "Liberia"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "LR",
+      "Republic of Liberia"
+    ],
+    "flagCode": "lr",
+    "geometryKey": "LBR",
+    "facts": []
+  },
+  {
+    "name": "Libya",
+    "iso2": "LY",
+    "iso3": "LBY",
+    "worldBank": {
+      "code": "LBY",
+      "sourceName": "Libya"
+    },
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "aliases": [
+      "LY",
+      "State of Libya",
+      "Dawlat Libya"
+    ],
+    "flagCode": "ly",
+    "geometryKey": "LBY",
+    "facts": []
+  },
+  {
+    "name": "Liechtenstein",
+    "iso2": "LI",
+    "iso3": "LIE",
+    "worldBank": {
+      "code": "LIE",
+      "sourceName": "Liechtenstein"
+    },
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "aliases": [
+      "LI",
+      "Principality of Liechtenstein",
+      "Fürstentum Liechtenstein"
+    ],
+    "flagCode": "li",
+    "geometryKey": "LIE",
+    "facts": []
+  },
+  {
+    "name": "Lithuania",
+    "iso2": "LT",
+    "iso3": "LTU",
+    "worldBank": {
+      "code": "LTU",
+      "sourceName": "Lithuania"
+    },
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "aliases": [
+      "LT",
+      "Republic of Lithuania",
+      "Lietuvos Respublika"
+    ],
+    "flagCode": "lt",
+    "geometryKey": "LTU",
+    "facts": []
+  },
+  {
+    "name": "Luxembourg",
+    "iso2": "LU",
+    "iso3": "LUX",
+    "worldBank": {
+      "code": "LUX",
+      "sourceName": "Luxembourg"
+    },
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "aliases": [
+      "LU",
+      "Grand Duchy of Luxembourg",
+      "Grand-Duché de Luxembourg",
+      "Großherzogtum Luxemburg",
+      "Groussherzogtum Lëtzebuerg"
+    ],
+    "flagCode": "lu",
+    "geometryKey": "LUX",
+    "facts": []
+  },
+  {
+    "name": "Madagascar",
+    "iso2": "MG",
+    "iso3": "MDG",
+    "worldBank": {
+      "code": "MDG",
+      "sourceName": "Madagascar"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "MG",
+      "Republic of Madagascar",
+      "Repoblikan'i Madagasikara",
+      "République de Madagascar"
+    ],
+    "flagCode": "mg",
+    "geometryKey": "MDG",
+    "facts": []
+  },
+  {
+    "name": "Malawi",
+    "iso2": "MW",
+    "iso3": "MWI",
+    "worldBank": {
+      "code": "MWI",
+      "sourceName": "Malawi"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "MW",
+      "Republic of Malawi"
+    ],
+    "flagCode": "mw",
+    "geometryKey": "MWI",
+    "facts": []
+  },
+  {
+    "name": "Malaysia",
+    "iso2": "MY",
+    "iso3": "MYS",
+    "worldBank": {
+      "code": "MYS",
+      "sourceName": "Malaysia"
+    },
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "aliases": [
+      "MY"
+    ],
+    "flagCode": "my",
+    "geometryKey": "MYS",
+    "facts": []
+  },
+  {
+    "name": "Maldives",
+    "iso2": "MV",
+    "iso3": "MDV",
+    "worldBank": {
+      "code": "MDV",
+      "sourceName": "Maldives"
+    },
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "aliases": [
+      "MV",
+      "Maldive Islands",
+      "Republic of the Maldives",
+      "Dhivehi Raajjeyge Jumhooriyya"
+    ],
+    "flagCode": "mv",
+    "geometryKey": "MDV",
+    "facts": []
+  },
+  {
+    "name": "Mali",
+    "iso2": "ML",
+    "iso3": "MLI",
+    "worldBank": {
+      "code": "MLI",
+      "sourceName": "Mali"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "ML",
+      "Republic of Mali",
+      "République du Mali"
+    ],
+    "flagCode": "ml",
+    "geometryKey": "MLI",
+    "facts": []
+  },
+  {
+    "name": "Malta",
+    "iso2": "MT",
+    "iso3": "MLT",
+    "worldBank": {
+      "code": "MLT",
+      "sourceName": "Malta"
+    },
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "aliases": [
+      "MT",
+      "Republic of Malta",
+      "Repubblika ta' Malta"
+    ],
+    "flagCode": "mt",
+    "geometryKey": "MLT",
+    "facts": []
+  },
+  {
+    "name": "Marshall Islands",
+    "iso2": "MH",
+    "iso3": "MHL",
+    "worldBank": {
+      "code": "MHL",
+      "sourceName": "Marshall Islands"
+    },
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "aliases": [
+      "MH",
+      "Republic of the Marshall Islands",
+      "Aolepān Aorōkin M̧ajeļ"
+    ],
+    "flagCode": "mh",
+    "geometryKey": "MHL",
+    "facts": []
+  },
+  {
+    "name": "Mauritania",
+    "iso2": "MR",
+    "iso3": "MRT",
+    "worldBank": {
+      "code": "MRT",
+      "sourceName": "Mauritania"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "MR",
+      "Islamic Republic of Mauritania",
+      "al-Jumhūriyyah al-ʾIslāmiyyah al-Mūrītāniyyah"
+    ],
+    "flagCode": "mr",
+    "geometryKey": "MRT",
+    "facts": []
+  },
+  {
+    "name": "Mauritius",
+    "iso2": "MU",
+    "iso3": "MUS",
+    "worldBank": {
+      "code": "MUS",
+      "sourceName": "Mauritius"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "MU",
+      "Republic of Mauritius",
+      "République de Maurice"
+    ],
+    "flagCode": "mu",
+    "geometryKey": "MUS",
+    "facts": []
+  },
+  {
+    "name": "Mexico",
+    "iso2": "MX",
+    "iso3": "MEX",
+    "worldBank": {
+      "code": "MEX",
+      "sourceName": "Mexico"
+    },
+    "region": "Americas",
+    "subregion": "North America",
+    "aliases": [
+      "MX",
+      "Mexicanos",
+      "United Mexican States",
+      "Estados Unidos Mexicanos"
+    ],
+    "flagCode": "mx",
+    "geometryKey": "MEX",
+    "facts": []
+  },
+  {
+    "name": "Micronesia",
+    "iso2": "FM",
+    "iso3": "FSM",
+    "worldBank": {
+      "code": "FSM",
+      "sourceName": "Micronesia, Fed. Sts."
+    },
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "aliases": [
+      "Federated States of Micronesia",
+      "FM",
+      "Micronesia, Federated States of"
+    ],
+    "flagCode": "fm",
+    "geometryKey": "FSM",
+    "facts": []
+  },
+  {
+    "name": "Moldova",
+    "iso2": "MD",
+    "iso3": "MDA",
+    "worldBank": {
+      "code": "MDA",
+      "sourceName": "Moldova"
+    },
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "aliases": [
+      "Republic of Moldova",
+      "MD",
+      "Moldova, Republic of",
+      "Republica Moldova"
+    ],
+    "flagCode": "md",
+    "geometryKey": "MDA",
+    "facts": []
+  },
+  {
+    "name": "Monaco",
+    "iso2": "MC",
+    "iso3": "MCO",
+    "worldBank": {
+      "code": "MCO",
+      "sourceName": "Monaco"
+    },
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "aliases": [
+      "MC",
+      "Principality of Monaco",
+      "Principauté de Monaco"
+    ],
+    "flagCode": "mc",
+    "geometryKey": "MCO",
+    "facts": []
+  },
+  {
+    "name": "Mongolia",
+    "iso2": "MN",
+    "iso3": "MNG",
+    "worldBank": {
+      "code": "MNG",
+      "sourceName": "Mongolia"
+    },
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "aliases": [
+      "MN"
+    ],
+    "flagCode": "mn",
+    "geometryKey": "MNG",
+    "facts": []
+  },
+  {
+    "name": "Montenegro",
+    "iso2": "ME",
+    "iso3": "MNE",
+    "worldBank": {
+      "code": "MNE",
+      "sourceName": "Montenegro"
+    },
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "aliases": [
+      "ME",
+      "Crna Gora"
+    ],
+    "flagCode": "me",
+    "geometryKey": "MNE",
+    "facts": []
+  },
+  {
+    "name": "Morocco",
+    "iso2": "MA",
+    "iso3": "MAR",
+    "worldBank": {
+      "code": "MAR",
+      "sourceName": "Morocco"
+    },
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "aliases": [
+      "MA",
+      "Kingdom of Morocco",
+      "Al-Mamlakah al-Maġribiyah"
+    ],
+    "flagCode": "ma",
+    "geometryKey": "MAR",
+    "facts": []
+  },
+  {
+    "name": "Mozambique",
+    "iso2": "MZ",
+    "iso3": "MOZ",
+    "worldBank": {
+      "code": "MOZ",
+      "sourceName": "Mozambique"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "MZ",
+      "Republic of Mozambique",
+      "República de Moçambique"
+    ],
+    "flagCode": "mz",
+    "geometryKey": "MOZ",
+    "facts": []
+  },
+  {
+    "name": "Myanmar",
+    "iso2": "MM",
+    "iso3": "MMR",
+    "worldBank": {
+      "code": "MMR",
+      "sourceName": "Myanmar"
+    },
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "aliases": [
+      "Burma",
+      "MM",
+      "Republic of the Union of Myanmar",
+      "Pyidaunzu Thanmăda Myăma Nainngandaw"
+    ],
+    "flagCode": "mm",
+    "geometryKey": "MMR",
+    "facts": []
+  },
+  {
+    "name": "Namibia",
+    "iso2": "NA",
+    "iso3": "NAM",
+    "worldBank": {
+      "code": "NAM",
+      "sourceName": "Namibia"
+    },
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "aliases": [
+      "NA",
+      "Namibië",
+      "Republic of Namibia"
+    ],
+    "flagCode": "na",
+    "geometryKey": "NAM",
+    "facts": []
+  },
+  {
+    "name": "Nauru",
+    "iso2": "NR",
+    "iso3": "NRU",
+    "worldBank": {
+      "code": "NRU",
+      "sourceName": "Nauru"
+    },
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "aliases": [
+      "NR",
+      "Naoero",
+      "Pleasant Island",
+      "Republic of Nauru",
+      "Ripublik Naoero"
+    ],
+    "flagCode": "nr",
+    "geometryKey": "NRU",
+    "facts": []
+  },
+  {
+    "name": "Nepal",
+    "iso2": "NP",
+    "iso3": "NPL",
+    "worldBank": {
+      "code": "NPL",
+      "sourceName": "Nepal"
+    },
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "aliases": [
+      "NP",
+      "Federal Democratic Republic of Nepal",
+      "Loktāntrik Ganatantra Nepāl"
+    ],
+    "flagCode": "np",
+    "geometryKey": "NPL",
+    "facts": []
+  },
+  {
+    "name": "Netherlands",
+    "iso2": "NL",
+    "iso3": "NLD",
+    "worldBank": {
+      "code": "NLD",
+      "sourceName": "Netherlands"
+    },
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "aliases": [
+      "NL",
+      "Holland",
+      "Nederland",
+      "The Netherlands"
+    ],
+    "flagCode": "nl",
+    "geometryKey": "NLD",
+    "facts": []
+  },
+  {
+    "name": "New Zealand",
+    "iso2": "NZ",
+    "iso3": "NZL",
+    "worldBank": {
+      "code": "NZL",
+      "sourceName": "New Zealand"
+    },
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "aliases": [
+      "NZ",
+      "Aotearoa"
+    ],
+    "flagCode": "nz",
+    "geometryKey": "NZL",
+    "facts": []
+  },
+  {
+    "name": "Nicaragua",
+    "iso2": "NI",
+    "iso3": "NIC",
+    "worldBank": {
+      "code": "NIC",
+      "sourceName": "Nicaragua"
+    },
+    "region": "Americas",
+    "subregion": "Central America",
+    "aliases": [
+      "NI",
+      "Republic of Nicaragua",
+      "República de Nicaragua"
+    ],
+    "flagCode": "ni",
+    "geometryKey": "NIC",
+    "facts": []
+  },
+  {
+    "name": "Niger",
+    "iso2": "NE",
+    "iso3": "NER",
+    "worldBank": {
+      "code": "NER",
+      "sourceName": "Niger"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "NE",
+      "Nijar"
+    ],
+    "flagCode": "ne",
+    "geometryKey": "NER",
+    "facts": []
+  },
+  {
+    "name": "Nigeria",
+    "iso2": "NG",
+    "iso3": "NGA",
+    "worldBank": {
+      "code": "NGA",
+      "sourceName": "Nigeria"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "NG",
+      "Nijeriya",
+      "Naíjíríà",
+      "Federal Republic of Nigeria"
+    ],
+    "flagCode": "ng",
+    "geometryKey": "NGA",
+    "facts": []
+  },
+  {
+    "name": "North Korea",
+    "iso2": "KP",
+    "iso3": "PRK",
+    "worldBank": {
+      "code": "PRK",
+      "sourceName": "Korea, Dem. People's Rep."
+    },
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "aliases": [
+      "Democratic People's Republic of Korea",
+      "DPRK",
+      "KP",
+      "조선민주주의인민공화국",
+      "Chosŏn Minjujuŭi Inmin Konghwaguk",
+      "Korea, Democratic People's Republic of",
+      "북한",
+      "북조선"
+    ],
+    "flagCode": "kp",
+    "geometryKey": "PRK",
+    "facts": []
+  },
+  {
+    "name": "North Macedonia",
+    "iso2": "MK",
+    "iso3": "MKD",
+    "worldBank": {
+      "code": "MKD",
+      "sourceName": "North Macedonia"
+    },
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "aliases": [
+      "Macedonia",
+      "FYROM",
+      "MK",
+      "The former Yugoslav Republic of Macedonia",
+      "Republic of North Macedonia",
+      "Macedonia, The Former Yugoslav Republic of",
+      "Република Северна Македонија"
+    ],
+    "flagCode": "mk",
+    "geometryKey": "MKD",
+    "facts": []
+  },
+  {
+    "name": "Norway",
+    "iso2": "NO",
+    "iso3": "NOR",
+    "worldBank": {
+      "code": "NOR",
+      "sourceName": "Norway"
+    },
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "aliases": [
+      "NO",
+      "Norge",
+      "Noreg",
+      "Kingdom of Norway",
+      "Kongeriket Norge",
+      "Kongeriket Noreg"
+    ],
+    "flagCode": "no",
+    "geometryKey": "NOR",
+    "facts": []
+  },
+  {
+    "name": "Oman",
+    "iso2": "OM",
+    "iso3": "OMN",
+    "worldBank": {
+      "code": "OMN",
+      "sourceName": "Oman"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "OM",
+      "Sultanate of Oman",
+      "Salṭanat ʻUmān"
+    ],
+    "flagCode": "om",
+    "geometryKey": "OMN",
+    "facts": []
+  },
+  {
+    "name": "Pakistan",
+    "iso2": "PK",
+    "iso3": "PAK",
+    "worldBank": {
+      "code": "PAK",
+      "sourceName": "Pakistan"
+    },
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "aliases": [
+      "PK",
+      "Pākistān",
+      "Islamic Republic of Pakistan",
+      "Islāmī Jumhūriya'eh Pākistān"
+    ],
+    "flagCode": "pk",
+    "geometryKey": "PAK",
+    "facts": []
+  },
+  {
+    "name": "Palau",
+    "iso2": "PW",
+    "iso3": "PLW",
+    "worldBank": {
+      "code": "PLW",
+      "sourceName": "Palau"
+    },
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "aliases": [
+      "PW",
+      "Republic of Palau",
+      "Beluu er a Belau"
+    ],
+    "flagCode": "pw",
+    "geometryKey": "PLW",
+    "facts": []
+  },
+  {
+    "name": "Palestine",
+    "iso2": "PS",
+    "iso3": "PSE",
+    "worldBank": {
+      "code": "PSE",
+      "sourceName": "West Bank and Gaza"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "State of Palestine",
+      "West Bank and Gaza",
+      "PS",
+      "Palestine, State of",
+      "Dawlat Filasṭin"
+    ],
+    "flagCode": "ps",
+    "geometryKey": "PSE",
+    "facts": []
+  },
+  {
+    "name": "Panama",
+    "iso2": "PA",
+    "iso3": "PAN",
+    "worldBank": {
+      "code": "PAN",
+      "sourceName": "Panama"
+    },
+    "region": "Americas",
+    "subregion": "Central America",
+    "aliases": [
+      "PA",
+      "Republic of Panama",
+      "República de Panamá"
+    ],
+    "flagCode": "pa",
+    "geometryKey": "PAN",
+    "facts": []
+  },
+  {
+    "name": "Papua New Guinea",
+    "iso2": "PG",
+    "iso3": "PNG",
+    "worldBank": {
+      "code": "PNG",
+      "sourceName": "Papua New Guinea"
+    },
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "aliases": [
+      "PG",
+      "Independent State of Papua New Guinea",
+      "Independen Stet bilong Papua Niugini"
+    ],
+    "flagCode": "pg",
+    "geometryKey": "PNG",
+    "facts": []
+  },
+  {
+    "name": "Paraguay",
+    "iso2": "PY",
+    "iso3": "PRY",
+    "worldBank": {
+      "code": "PRY",
+      "sourceName": "Paraguay"
+    },
+    "region": "Americas",
+    "subregion": "South America",
+    "aliases": [
+      "PY",
+      "Republic of Paraguay",
+      "República del Paraguay",
+      "Tetã Paraguái"
+    ],
+    "flagCode": "py",
+    "geometryKey": "PRY",
+    "facts": []
+  },
+  {
+    "name": "Peru",
+    "iso2": "PE",
+    "iso3": "PER",
+    "worldBank": {
+      "code": "PER",
+      "sourceName": "Peru"
+    },
+    "region": "Americas",
+    "subregion": "South America",
+    "aliases": [
+      "PE",
+      "Republic of Peru",
+      "República del Perú"
+    ],
+    "flagCode": "pe",
+    "geometryKey": "PER",
+    "facts": []
+  },
+  {
+    "name": "Philippines",
+    "iso2": "PH",
+    "iso3": "PHL",
+    "worldBank": {
+      "code": "PHL",
+      "sourceName": "Philippines"
+    },
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "aliases": [
+      "PH",
+      "Republic of the Philippines",
+      "Repúblika ng Pilipinas"
+    ],
+    "flagCode": "ph",
+    "geometryKey": "PHL",
+    "facts": []
+  },
+  {
+    "name": "Poland",
+    "iso2": "PL",
+    "iso3": "POL",
+    "worldBank": {
+      "code": "POL",
+      "sourceName": "Poland"
+    },
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "aliases": [
+      "PL",
+      "Republic of Poland",
+      "Rzeczpospolita Polska"
+    ],
+    "flagCode": "pl",
+    "geometryKey": "POL",
+    "facts": []
+  },
+  {
+    "name": "Portugal",
+    "iso2": "PT",
+    "iso3": "PRT",
+    "worldBank": {
+      "code": "PRT",
+      "sourceName": "Portugal"
+    },
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "aliases": [
+      "PT",
+      "Portuguesa",
+      "Portuguese Republic",
+      "República Portuguesa"
+    ],
+    "flagCode": "pt",
+    "geometryKey": "PRT",
+    "facts": []
+  },
+  {
+    "name": "Qatar",
+    "iso2": "QA",
+    "iso3": "QAT",
+    "worldBank": {
+      "code": "QAT",
+      "sourceName": "Qatar"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "QA",
+      "State of Qatar",
+      "Dawlat Qaṭar"
+    ],
+    "flagCode": "qa",
+    "geometryKey": "QAT",
+    "facts": []
+  },
+  {
+    "name": "Republic of the Congo",
+    "iso2": "CG",
+    "iso3": "COG",
+    "worldBank": {
+      "code": "COG",
+      "sourceName": "Congo, Rep."
+    },
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "aliases": [
+      "Congo",
+      "Congo-Brazzaville",
+      "CG"
+    ],
+    "flagCode": "cg",
+    "geometryKey": "COG",
+    "facts": []
+  },
+  {
+    "name": "Romania",
+    "iso2": "RO",
+    "iso3": "ROU",
+    "worldBank": {
+      "code": "ROU",
+      "sourceName": "Romania"
+    },
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "aliases": [
+      "RO",
+      "Rumania",
+      "Roumania",
+      "România"
+    ],
+    "flagCode": "ro",
+    "geometryKey": "ROU",
+    "facts": []
+  },
+  {
+    "name": "Russia",
+    "iso2": "RU",
+    "iso3": "RUS",
+    "worldBank": {
+      "code": "RUS",
+      "sourceName": "Russian Federation"
+    },
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "aliases": [
+      "RU",
+      "Russian Federation",
+      "Российская Федерация"
+    ],
+    "flagCode": "ru",
+    "geometryKey": "RUS",
+    "facts": []
+  },
+  {
+    "name": "Rwanda",
+    "iso2": "RW",
+    "iso3": "RWA",
+    "worldBank": {
+      "code": "RWA",
+      "sourceName": "Rwanda"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "RW",
+      "Republic of Rwanda",
+      "Repubulika y'u Rwanda",
+      "République du Rwanda"
+    ],
+    "flagCode": "rw",
+    "geometryKey": "RWA",
+    "facts": []
+  },
+  {
+    "name": "Saint Kitts and Nevis",
+    "iso2": "KN",
+    "iso3": "KNA",
+    "worldBank": {
+      "code": "KNA",
+      "sourceName": "St. Kitts and Nevis"
+    },
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "aliases": [
+      "KN",
+      "Federation of Saint Christopher and Nevis"
+    ],
+    "flagCode": "kn",
+    "geometryKey": "KNA",
+    "facts": []
+  },
+  {
+    "name": "Saint Lucia",
+    "iso2": "LC",
+    "iso3": "LCA",
+    "worldBank": {
+      "code": "LCA",
+      "sourceName": "St. Lucia"
+    },
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "aliases": [
+      "LC"
+    ],
+    "flagCode": "lc",
+    "geometryKey": "LCA",
+    "facts": []
+  },
+  {
+    "name": "Saint Vincent and the Grenadines",
+    "iso2": "VC",
+    "iso3": "VCT",
+    "worldBank": {
+      "code": "VCT",
+      "sourceName": "St. Vincent and the Grenadines"
+    },
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "aliases": [
+      "VC"
+    ],
+    "flagCode": "vc",
+    "geometryKey": "VCT",
+    "facts": []
+  },
+  {
+    "name": "Samoa",
+    "iso2": "WS",
+    "iso3": "WSM",
+    "worldBank": {
+      "code": "WSM",
+      "sourceName": "Samoa"
+    },
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "aliases": [
+      "WS",
+      "Independent State of Samoa",
+      "Malo Saʻoloto Tutoʻatasi o Sāmoa"
+    ],
+    "flagCode": "ws",
+    "geometryKey": "WSM",
+    "facts": []
+  },
+  {
+    "name": "San Marino",
+    "iso2": "SM",
+    "iso3": "SMR",
+    "worldBank": {
+      "code": "SMR",
+      "sourceName": "San Marino"
+    },
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "aliases": [
+      "SM",
+      "Republic of San Marino",
+      "Repubblica di San Marino"
+    ],
+    "flagCode": "sm",
+    "geometryKey": "SMR",
+    "facts": []
+  },
+  {
+    "name": "São Tomé and Príncipe",
+    "iso2": "ST",
+    "iso3": "STP",
+    "worldBank": {
+      "code": "STP",
+      "sourceName": "Sao Tome and Principe"
+    },
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "aliases": [
+      "ST",
+      "Democratic Republic of São Tomé and Príncipe",
+      "Sao Tome and Principe",
+      "República Democrática de São Tomé e Príncipe"
+    ],
+    "flagCode": "st",
+    "geometryKey": "STP",
+    "facts": []
+  },
+  {
+    "name": "Saudi Arabia",
+    "iso2": "SA",
+    "iso3": "SAU",
+    "worldBank": {
+      "code": "SAU",
+      "sourceName": "Saudi Arabia"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "Saudi",
+      "SA",
+      "Kingdom of Saudi Arabia",
+      "Al-Mamlakah al-‘Arabiyyah as-Su‘ūdiyyah"
+    ],
+    "flagCode": "sa",
+    "geometryKey": "SAU",
+    "facts": []
+  },
+  {
+    "name": "Senegal",
+    "iso2": "SN",
+    "iso3": "SEN",
+    "worldBank": {
+      "code": "SEN",
+      "sourceName": "Senegal"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "SN",
+      "Republic of Senegal",
+      "République du Sénégal"
+    ],
+    "flagCode": "sn",
+    "geometryKey": "SEN",
+    "facts": []
+  },
+  {
+    "name": "Serbia",
+    "iso2": "RS",
+    "iso3": "SRB",
+    "worldBank": {
+      "code": "SRB",
+      "sourceName": "Serbia"
+    },
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "aliases": [
+      "RS",
+      "Srbija",
+      "Republika Srbija",
+      "Србија",
+      "Република Србија",
+      "Republic of Serbia"
+    ],
+    "flagCode": "rs",
+    "geometryKey": "SRB",
+    "facts": []
+  },
+  {
+    "name": "Seychelles",
+    "iso2": "SC",
+    "iso3": "SYC",
+    "worldBank": {
+      "code": "SYC",
+      "sourceName": "Seychelles"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "SC",
+      "Republic of Seychelles",
+      "Repiblik Sesel",
+      "République des Seychelles"
+    ],
+    "flagCode": "sc",
+    "geometryKey": "SYC",
+    "facts": []
+  },
+  {
+    "name": "Sierra Leone",
+    "iso2": "SL",
+    "iso3": "SLE",
+    "worldBank": {
+      "code": "SLE",
+      "sourceName": "Sierra Leone"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "SL",
+      "Republic of Sierra Leone"
+    ],
+    "flagCode": "sl",
+    "geometryKey": "SLE",
+    "facts": []
+  },
+  {
+    "name": "Singapore",
+    "iso2": "SG",
+    "iso3": "SGP",
+    "worldBank": {
+      "code": "SGP",
+      "sourceName": "Singapore"
+    },
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "aliases": [
+      "SG",
+      "Singapura",
+      "Republik Singapura",
+      "新加坡共和国"
+    ],
+    "flagCode": "sg",
+    "geometryKey": "SGP",
+    "facts": []
+  },
+  {
+    "name": "Slovakia",
+    "iso2": "SK",
+    "iso3": "SVK",
+    "worldBank": {
+      "code": "SVK",
+      "sourceName": "Slovak Republic"
+    },
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "aliases": [
+      "SK",
+      "Slovak Republic",
+      "Slovenská republika"
+    ],
+    "flagCode": "sk",
+    "geometryKey": "SVK",
+    "facts": []
+  },
+  {
+    "name": "Slovenia",
+    "iso2": "SI",
+    "iso3": "SVN",
+    "worldBank": {
+      "code": "SVN",
+      "sourceName": "Slovenia"
+    },
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "aliases": [
+      "SI",
+      "Republic of Slovenia",
+      "Republika Slovenija"
+    ],
+    "flagCode": "si",
+    "geometryKey": "SVN",
+    "facts": []
+  },
+  {
+    "name": "Solomon Islands",
+    "iso2": "SB",
+    "iso3": "SLB",
+    "worldBank": {
+      "code": "SLB",
+      "sourceName": "Solomon Islands"
+    },
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "aliases": [
+      "SB"
+    ],
+    "flagCode": "sb",
+    "geometryKey": "SLB",
+    "facts": []
+  },
+  {
+    "name": "Somalia",
+    "iso2": "SO",
+    "iso3": "SOM",
+    "worldBank": {
+      "code": "SOM",
+      "sourceName": "Somalia, Fed. Rep."
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "SO",
+      "aṣ-Ṣūmāl",
+      "Federal Republic of Somalia",
+      "Jamhuuriyadda Federaalka Soomaaliya",
+      "Jumhūriyyat aṣ-Ṣūmāl al-Fiderāliyya"
+    ],
+    "flagCode": "so",
+    "geometryKey": "SOM",
+    "facts": []
+  },
+  {
+    "name": "South Africa",
+    "iso2": "ZA",
+    "iso3": "ZAF",
+    "worldBank": {
+      "code": "ZAF",
+      "sourceName": "South Africa"
+    },
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "aliases": [
+      "ZA",
+      "RSA",
+      "Suid-Afrika",
+      "Republic of South Africa"
+    ],
+    "flagCode": "za",
+    "geometryKey": "ZAF",
+    "facts": []
+  },
+  {
+    "name": "South Korea",
+    "iso2": "KR",
+    "iso3": "KOR",
+    "worldBank": {
+      "code": "KOR",
+      "sourceName": "Korea, Rep."
+    },
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "aliases": [
+      "Republic of Korea",
+      "Korea, Republic of",
+      "KR",
+      "남한",
+      "남조선"
+    ],
+    "flagCode": "kr",
+    "geometryKey": "KOR",
+    "facts": []
+  },
+  {
+    "name": "South Sudan",
+    "iso2": "SS",
+    "iso3": "SSD",
+    "worldBank": {
+      "code": "SSD",
+      "sourceName": "South Sudan"
+    },
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "aliases": [
+      "SS"
+    ],
+    "flagCode": "ss",
+    "geometryKey": "SSD",
+    "facts": []
+  },
+  {
+    "name": "Spain",
+    "iso2": "ES",
+    "iso3": "ESP",
+    "worldBank": {
+      "code": "ESP",
+      "sourceName": "Spain"
+    },
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "aliases": [
+      "ES",
+      "Kingdom of Spain",
+      "Reino de España"
+    ],
+    "flagCode": "es",
+    "geometryKey": "ESP",
+    "facts": []
+  },
+  {
+    "name": "Sri Lanka",
+    "iso2": "LK",
+    "iso3": "LKA",
+    "worldBank": {
+      "code": "LKA",
+      "sourceName": "Sri Lanka"
+    },
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "aliases": [
+      "LK",
+      "ilaṅkai",
+      "Democratic Socialist Republic of Sri Lanka"
+    ],
+    "flagCode": "lk",
+    "geometryKey": "LKA",
+    "facts": []
+  },
+  {
+    "name": "Sudan",
+    "iso2": "SD",
+    "iso3": "SDN",
+    "worldBank": {
+      "code": "SDN",
+      "sourceName": "Sudan"
+    },
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "aliases": [
+      "SD",
+      "Republic of the Sudan",
+      "Jumhūrīyat as-Sūdān"
+    ],
+    "flagCode": "sd",
+    "geometryKey": "SDN",
+    "facts": []
+  },
+  {
+    "name": "Suriname",
+    "iso2": "SR",
+    "iso3": "SUR",
+    "worldBank": {
+      "code": "SUR",
+      "sourceName": "Suriname"
+    },
+    "region": "Americas",
+    "subregion": "South America",
+    "aliases": [
+      "SR",
+      "Sarnam",
+      "Sranangron",
+      "Republic of Suriname",
+      "Republiek Suriname"
+    ],
+    "flagCode": "sr",
+    "geometryKey": "SUR",
+    "facts": []
+  },
+  {
+    "name": "Sweden",
+    "iso2": "SE",
+    "iso3": "SWE",
+    "worldBank": {
+      "code": "SWE",
+      "sourceName": "Sweden"
+    },
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "aliases": [
+      "SE",
+      "Kingdom of Sweden",
+      "Konungariket Sverige"
+    ],
+    "flagCode": "se",
+    "geometryKey": "SWE",
+    "facts": []
+  },
+  {
+    "name": "Switzerland",
+    "iso2": "CH",
+    "iso3": "CHE",
+    "worldBank": {
+      "code": "CHE",
+      "sourceName": "Switzerland"
+    },
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "aliases": [
+      "CH",
+      "Swiss Confederation",
+      "Schweiz",
+      "Suisse",
+      "Svizzera",
+      "Svizra"
+    ],
+    "flagCode": "ch",
+    "geometryKey": "CHE",
+    "facts": []
+  },
+  {
+    "name": "Syria",
+    "iso2": "SY",
+    "iso3": "SYR",
+    "worldBank": {
+      "code": "SYR",
+      "sourceName": "Syrian Arab Republic"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "SY",
+      "Syrian Arab Republic",
+      "Al-Jumhūrīyah Al-ʻArabīyah As-Sūrīyah"
+    ],
+    "flagCode": "sy",
+    "geometryKey": "SYR",
+    "facts": []
+  },
+  {
+    "name": "Tajikistan",
+    "iso2": "TJ",
+    "iso3": "TJK",
+    "worldBank": {
+      "code": "TJK",
+      "sourceName": "Tajikistan"
+    },
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "aliases": [
+      "TJ",
+      "Toçikiston",
+      "Republic of Tajikistan",
+      "Ҷумҳурии Тоҷикистон",
+      "Çumhuriyi Toçikiston"
+    ],
+    "flagCode": "tj",
+    "geometryKey": "TJK",
+    "facts": []
+  },
+  {
+    "name": "Tanzania",
+    "iso2": "TZ",
+    "iso3": "TZA",
+    "worldBank": {
+      "code": "TZA",
+      "sourceName": "Tanzania"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "TZ",
+      "Tanzania, United Republic of",
+      "United Republic of Tanzania",
+      "Jamhuri ya Muungano wa Tanzania"
+    ],
+    "flagCode": "tz",
+    "geometryKey": "TZA",
+    "facts": []
+  },
+  {
+    "name": "Thailand",
+    "iso2": "TH",
+    "iso3": "THA",
+    "worldBank": {
+      "code": "THA",
+      "sourceName": "Thailand"
+    },
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "aliases": [
+      "TH",
+      "Prathet",
+      "Thai",
+      "Kingdom of Thailand",
+      "ราชอาณาจักรไทย",
+      "Ratcha Anachak Thai"
+    ],
+    "flagCode": "th",
+    "geometryKey": "THA",
+    "facts": []
+  },
+  {
+    "name": "Timor-Leste",
+    "iso2": "TL",
+    "iso3": "TLS",
+    "worldBank": {
+      "code": "TLS",
+      "sourceName": "Timor-Leste"
+    },
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "aliases": [
+      "East Timor",
+      "TL",
+      "Timor",
+      "Democratic Republic of Timor-Leste",
+      "República Democrática de Timor-Leste",
+      "Repúblika Demokrátika Timór-Leste",
+      "Timór Lorosa'e",
+      "Timor Lorosae"
+    ],
+    "flagCode": "tl",
+    "geometryKey": "TLS",
+    "facts": []
+  },
+  {
+    "name": "Togo",
+    "iso2": "TG",
+    "iso3": "TGO",
+    "worldBank": {
+      "code": "TGO",
+      "sourceName": "Togo"
+    },
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "aliases": [
+      "TG",
+      "Togolese",
+      "Togolese Republic",
+      "République Togolaise"
+    ],
+    "flagCode": "tg",
+    "geometryKey": "TGO",
+    "facts": []
+  },
+  {
+    "name": "Tonga",
+    "iso2": "TO",
+    "iso3": "TON",
+    "worldBank": {
+      "code": "TON",
+      "sourceName": "Tonga"
+    },
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "aliases": [
+      "TO"
+    ],
+    "flagCode": "to",
+    "geometryKey": "TON",
+    "facts": []
+  },
+  {
+    "name": "Trinidad and Tobago",
+    "iso2": "TT",
+    "iso3": "TTO",
+    "worldBank": {
+      "code": "TTO",
+      "sourceName": "Trinidad and Tobago"
+    },
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "aliases": [
+      "TT",
+      "Republic of Trinidad and Tobago"
+    ],
+    "flagCode": "tt",
+    "geometryKey": "TTO",
+    "facts": []
+  },
+  {
+    "name": "Tunisia",
+    "iso2": "TN",
+    "iso3": "TUN",
+    "worldBank": {
+      "code": "TUN",
+      "sourceName": "Tunisia"
+    },
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "aliases": [
+      "TN",
+      "Republic of Tunisia",
+      "al-Jumhūriyyah at-Tūnisiyyah"
+    ],
+    "flagCode": "tn",
+    "geometryKey": "TUN",
+    "facts": []
+  },
+  {
+    "name": "Türkiye",
+    "iso2": "TR",
+    "iso3": "TUR",
+    "worldBank": {
+      "code": "TUR",
+      "sourceName": "Turkiye"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "Turkey",
+      "Turkiye",
+      "TR",
+      "Republic of Turkey",
+      "Türkiye Cumhuriyeti"
+    ],
+    "flagCode": "tr",
+    "geometryKey": "TUR",
+    "facts": []
+  },
+  {
+    "name": "Turkmenistan",
+    "iso2": "TM",
+    "iso3": "TKM",
+    "worldBank": {
+      "code": "TKM",
+      "sourceName": "Turkmenistan"
+    },
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "aliases": [
+      "TM"
+    ],
+    "flagCode": "tm",
+    "geometryKey": "TKM",
+    "facts": []
+  },
+  {
+    "name": "Tuvalu",
+    "iso2": "TV",
+    "iso3": "TUV",
+    "worldBank": {
+      "code": "TUV",
+      "sourceName": "Tuvalu"
+    },
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "aliases": [
+      "TV"
+    ],
+    "flagCode": "tv",
+    "geometryKey": "TUV",
+    "facts": []
+  },
+  {
+    "name": "Uganda",
+    "iso2": "UG",
+    "iso3": "UGA",
+    "worldBank": {
+      "code": "UGA",
+      "sourceName": "Uganda"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "UG",
+      "Republic of Uganda",
+      "Jamhuri ya Uganda"
+    ],
+    "flagCode": "ug",
+    "geometryKey": "UGA",
+    "facts": []
+  },
+  {
+    "name": "Ukraine",
+    "iso2": "UA",
+    "iso3": "UKR",
+    "worldBank": {
+      "code": "UKR",
+      "sourceName": "Ukraine"
+    },
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "aliases": [
+      "UA",
+      "Ukrayina"
+    ],
+    "flagCode": "ua",
+    "geometryKey": "UKR",
+    "facts": []
+  },
+  {
+    "name": "United Arab Emirates",
+    "iso2": "AE",
+    "iso3": "ARE",
+    "worldBank": {
+      "code": "ARE",
+      "sourceName": "United Arab Emirates"
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "AE",
+      "UAE",
+      "Emirates"
+    ],
+    "flagCode": "ae",
+    "geometryKey": "ARE",
+    "facts": []
+  },
+  {
+    "name": "United Kingdom",
+    "iso2": "GB",
+    "iso3": "GBR",
+    "worldBank": {
+      "code": "GBR",
+      "sourceName": "United Kingdom"
+    },
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "aliases": [
+      "GB",
+      "UK",
+      "Great Britain"
+    ],
+    "flagCode": "gb",
+    "geometryKey": "GBR",
+    "facts": []
+  },
+  {
+    "name": "United States",
+    "iso2": "US",
+    "iso3": "USA",
+    "worldBank": {
+      "code": "USA",
+      "sourceName": "United States"
+    },
+    "region": "Americas",
+    "subregion": "North America",
+    "aliases": [
+      "US",
+      "USA",
+      "United States of America"
+    ],
+    "flagCode": "us",
+    "geometryKey": "USA",
+    "facts": []
+  },
+  {
+    "name": "Uruguay",
+    "iso2": "UY",
+    "iso3": "URY",
+    "worldBank": {
+      "code": "URY",
+      "sourceName": "Uruguay"
+    },
+    "region": "Americas",
+    "subregion": "South America",
+    "aliases": [
+      "UY",
+      "Oriental Republic of Uruguay",
+      "República Oriental del Uruguay"
+    ],
+    "flagCode": "uy",
+    "geometryKey": "URY",
+    "facts": []
+  },
+  {
+    "name": "Uzbekistan",
+    "iso2": "UZ",
+    "iso3": "UZB",
+    "worldBank": {
+      "code": "UZB",
+      "sourceName": "Uzbekistan"
+    },
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "aliases": [
+      "UZ",
+      "Republic of Uzbekistan",
+      "O‘zbekiston Respublikasi",
+      "Ўзбекистон Республикаси"
+    ],
+    "flagCode": "uz",
+    "geometryKey": "UZB",
+    "facts": []
+  },
+  {
+    "name": "Vanuatu",
+    "iso2": "VU",
+    "iso3": "VUT",
+    "worldBank": {
+      "code": "VUT",
+      "sourceName": "Vanuatu"
+    },
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "aliases": [
+      "VU",
+      "Republic of Vanuatu",
+      "Ripablik blong Vanuatu",
+      "République de Vanuatu"
+    ],
+    "flagCode": "vu",
+    "geometryKey": "VUT",
+    "facts": []
+  },
+  {
+    "name": "Vatican City",
+    "iso2": "VA",
+    "iso3": "VAT",
+    "worldBank": null,
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "aliases": [
+      "Holy See",
+      "Vatican",
+      "VA",
+      "Holy See (Vatican City State)",
+      "Vatican City State",
+      "Stato della Città del Vaticano"
+    ],
+    "flagCode": "va",
+    "geometryKey": "VAT",
+    "facts": [],
+    "manualAreaKm2": 0.49,
+    "manualAreaNote": "Manual Vatican City supplement required by the Areale specification."
+  },
+  {
+    "name": "Venezuela",
+    "iso2": "VE",
+    "iso3": "VEN",
+    "worldBank": {
+      "code": "VEN",
+      "sourceName": "Venezuela, RB"
+    },
+    "region": "Americas",
+    "subregion": "South America",
+    "aliases": [
+      "VE",
+      "Bolivarian Republic of Venezuela",
+      "Venezuela, Bolivarian Republic of",
+      "República Bolivariana de Venezuela"
+    ],
+    "flagCode": "ve",
+    "geometryKey": "VEN",
+    "facts": []
+  },
+  {
+    "name": "Vietnam",
+    "iso2": "VN",
+    "iso3": "VNM",
+    "worldBank": {
+      "code": "VNM",
+      "sourceName": "Viet Nam"
+    },
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "aliases": [
+      "VN",
+      "Socialist Republic of Vietnam",
+      "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+      "Viet Nam"
+    ],
+    "flagCode": "vn",
+    "geometryKey": "VNM",
+    "facts": []
+  },
+  {
+    "name": "Yemen",
+    "iso2": "YE",
+    "iso3": "YEM",
+    "worldBank": {
+      "code": "YEM",
+      "sourceName": "Yemen, Rep."
+    },
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": [
+      "YE",
+      "Yemeni Republic",
+      "al-Jumhūriyyah al-Yamaniyyah"
+    ],
+    "flagCode": "ye",
+    "geometryKey": "YEM",
+    "facts": []
+  },
+  {
+    "name": "Zambia",
+    "iso2": "ZM",
+    "iso3": "ZMB",
+    "worldBank": {
+      "code": "ZMB",
+      "sourceName": "Zambia"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "ZM",
+      "Republic of Zambia"
+    ],
+    "flagCode": "zm",
+    "geometryKey": "ZMB",
+    "facts": []
+  },
+  {
+    "name": "Zimbabwe",
+    "iso2": "ZW",
+    "iso3": "ZWE",
+    "worldBank": {
+      "code": "ZWE",
+      "sourceName": "Zimbabwe"
+    },
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "aliases": [
+      "ZW",
+      "Republic of Zimbabwe"
+    ],
+    "flagCode": "zw",
+    "geometryKey": "ZWE",
+    "facts": []
+  }
+]

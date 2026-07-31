@@ -1,0 +1,14 @@
+{
+  "version": "natural-earth-5.1.1-areale-1",
+  "defaultMinimumComponentShare": 0.005,
+  "countries": {
+    "CPV": { "minimumComponentShare": 0, "reason": "Preserve the sovereign archipelago." },
+    "FJI": { "minimumComponentShare": 0, "reason": "Preserve the sovereign archipelago." },
+    "IDN": { "minimumComponentShare": 0.0005, "reason": "Preserve significant constituent islands." },
+    "JPN": { "minimumComponentShare": 0.001, "reason": "Preserve the four principal islands and island chain." },
+    "KIR": { "minimumComponentShare": 0, "reason": "The country has no mainland; preserve all available atolls." },
+    "NZL": { "minimumComponentShare": 0.001, "reason": "Preserve Stewart Island alongside the principal islands." },
+    "PHL": { "minimumComponentShare": 0.0005, "reason": "Preserve significant constituent islands." }
+  },
+  "manuallyInspected": ["IDN", "PHL", "JPN", "NZL", "GRC", "CHL", "RUS", "USA", "KIR", "FJI", "CPV"]
+}

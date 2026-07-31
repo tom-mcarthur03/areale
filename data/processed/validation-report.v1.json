@@ -1,0 +1,1243 @@
+{
+  "generatedAt": "2026-07-31T22:45:17.019Z",
+  "dataVersion": "world-bank-AG.LND.TOTL.K2-v2-249-areale-1",
+  "geometryVersion": "natural-earth-5.1.1-50m-areale-1",
+  "countryCount": 195,
+  "areaSourceYears": [
+    2023
+  ],
+  "manualSupplements": [
+    {
+      "iso3": "VAT",
+      "areaKm2": 0.49,
+      "geometry": "Manually supplied local polygon marker."
+    },
+    {
+      "iso3": "PSE",
+      "mapping": "World Bank PSE / West Bank and Gaza to Palestine; Natural Earth PSE/PSX mapping."
+    }
+  ],
+  "missingValues": [],
+  "duplicateMappings": [],
+  "sourceNameMismatches": [],
+  "geometryExceptions": {
+    "version": "natural-earth-5.1.1-areale-1",
+    "defaultMinimumComponentShare": 0.005,
+    "countries": {
+      "CPV": {
+        "minimumComponentShare": 0,
+        "reason": "Preserve the sovereign archipelago."
+      },
+      "FJI": {
+        "minimumComponentShare": 0,
+        "reason": "Preserve the sovereign archipelago."
+      },
+      "IDN": {
+        "minimumComponentShare": 0.0005,
+        "reason": "Preserve significant constituent islands."
+      },
+      "JPN": {
+        "minimumComponentShare": 0.001,
+        "reason": "Preserve the four principal islands and island chain."
+      },
+      "KIR": {
+        "minimumComponentShare": 0,
+        "reason": "The country has no mainland; preserve all available atolls."
+      },
+      "NZL": {
+        "minimumComponentShare": 0.001,
+        "reason": "Preserve Stewart Island alongside the principal islands."
+      },
+      "PHL": {
+        "minimumComponentShare": 0.0005,
+        "reason": "Preserve significant constituent islands."
+      }
+    },
+    "manuallyInspected": [
+      "IDN",
+      "PHL",
+      "JPN",
+      "NZL",
+      "GRC",
+      "CHL",
+      "RUS",
+      "USA",
+      "KIR",
+      "FJI",
+      "CPV"
+    ]
+  },
+  "geometryComponents": [
+    {
+      "iso3": "AFG",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ALB",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "DZA",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "AND",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "AGO",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ATG",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ARG",
+      "inputComponents": 4,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ARM",
+      "inputComponents": 2,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "AUS",
+      "inputComponents": 46,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "AUT",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "AZE",
+      "inputComponents": 3,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BHS",
+      "inputComponents": 15,
+      "retainedComponents": 15,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BHR",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BGD",
+      "inputComponents": 7,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BRB",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BLR",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BEL",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BLZ",
+      "inputComponents": 3,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BEN",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BTN",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BOL",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BIH",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BWA",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BRA",
+      "inputComponents": 17,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BRN",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BGR",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BFA",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "BDI",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "CPV",
+      "inputComponents": 8,
+      "retainedComponents": 8,
+      "threshold": 0
+    },
+    {
+      "iso3": "KHM",
+      "inputComponents": 3,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "CMR",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "CAN",
+      "inputComponents": 141,
+      "retainedComponents": 8,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "CAF",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "TCD",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "CHL",
+      "inputComponents": 31,
+      "retainedComponents": 7,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "CHN",
+      "inputComponents": 13,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "COL",
+      "inputComponents": 2,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "COM",
+      "inputComponents": 3,
+      "retainedComponents": 3,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "CRI",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "CIV",
+      "inputComponents": 2,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "HRV",
+      "inputComponents": 13,
+      "retainedComponents": 7,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "CUB",
+      "inputComponents": 7,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "CYP",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "CZE",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "COD",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "DNK",
+      "inputComponents": 12,
+      "retainedComponents": 8,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "DJI",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "DMA",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "DOM",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ECU",
+      "inputComponents": 9,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "EGY",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SLV",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "GNQ",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ERI",
+      "inputComponents": 3,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "EST",
+      "inputComponents": 4,
+      "retainedComponents": 3,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SWZ",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ETH",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "FJI",
+      "inputComponents": 21,
+      "retainedComponents": 21,
+      "threshold": 0
+    },
+    {
+      "iso3": "FIN",
+      "inputComponents": 8,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "FRA",
+      "inputComponents": 10,
+      "retainedComponents": 3,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "GAB",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "GMB",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "GEO",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "DEU",
+      "inputComponents": 6,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "GHA",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "GRC",
+      "inputComponents": 40,
+      "retainedComponents": 7,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "GRD",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "GTM",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "GIN",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "GNB",
+      "inputComponents": 7,
+      "retainedComponents": 4,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "GUY",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "HTI",
+      "inputComponents": 3,
+      "retainedComponents": 3,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "HND",
+      "inputComponents": 3,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "HUN",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ISL",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "IND",
+      "inputComponents": 14,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "IDN",
+      "inputComponents": 133,
+      "retainedComponents": 46,
+      "threshold": 0.0005
+    },
+    {
+      "iso3": "IRN",
+      "inputComponents": 2,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "IRQ",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "IRL",
+      "inputComponents": 2,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ISR",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ITA",
+      "inputComponents": 8,
+      "retainedComponents": 3,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "JAM",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "JPN",
+      "inputComponents": 34,
+      "retainedComponents": 12,
+      "threshold": 0.001
+    },
+    {
+      "iso3": "JOR",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "KAZ",
+      "inputComponents": 4,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "KEN",
+      "inputComponents": 2,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "KIR",
+      "inputComponents": 19,
+      "retainedComponents": 19,
+      "threshold": 0
+    },
+    {
+      "iso3": "KWT",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "KGZ",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "LAO",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "LVA",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "LBN",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "LSO",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "LBR",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "LBY",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "LIE",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "LTU",
+      "inputComponents": 2,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "LUX",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MDG",
+      "inputComponents": 3,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MWI",
+      "inputComponents": 3,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MYS",
+      "inputComponents": 9,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MDV",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MLI",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MLT",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MHL",
+      "inputComponents": 5,
+      "retainedComponents": 5,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MRT",
+      "inputComponents": 2,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MUS",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MEX",
+      "inputComponents": 16,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "FSM",
+      "inputComponents": 5,
+      "retainedComponents": 5,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MDA",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MCO",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MNG",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MNE",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MAR",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MOZ",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MMR",
+      "inputComponents": 19,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "NAM",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "NRU",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "NPL",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "NLD",
+      "inputComponents": 12,
+      "retainedComponents": 4,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "NZL",
+      "inputComponents": 13,
+      "retainedComponents": 6,
+      "threshold": 0.001
+    },
+    {
+      "iso3": "NIC",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "NER",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "NGA",
+      "inputComponents": 2,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "PRK",
+      "inputComponents": 2,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "MKD",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "NOR",
+      "inputComponents": 32,
+      "retainedComponents": 5,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "OMN",
+      "inputComponents": 4,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "PAK",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "PLW",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "PSE",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "PAN",
+      "inputComponents": 5,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "PNG",
+      "inputComponents": 26,
+      "retainedComponents": 4,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "PRY",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "PER",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "PHL",
+      "inputComponents": 48,
+      "retainedComponents": 39,
+      "threshold": 0.0005
+    },
+    {
+      "iso3": "POL",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "PRT",
+      "inputComponents": 9,
+      "retainedComponents": 3,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "QAT",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "COG",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ROU",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "RUS",
+      "inputComponents": 101,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "RWA",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "KNA",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "LCA",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "VCT",
+      "inputComponents": 3,
+      "retainedComponents": 3,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "WSM",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SMR",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "STP",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SAU",
+      "inputComponents": 4,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SEN",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SRB",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SYC",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SLE",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SGP",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SVK",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SVN",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SLB",
+      "inputComponents": 21,
+      "retainedComponents": 19,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SOM",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ZAF",
+      "inputComponents": 2,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "KOR",
+      "inputComponents": 11,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SSD",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ESP",
+      "inputComponents": 12,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "LKA",
+      "inputComponents": 3,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SDN",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SUR",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SWE",
+      "inputComponents": 6,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "CHE",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "SYR",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "TJK",
+      "inputComponents": 3,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "TZA",
+      "inputComponents": 4,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "THA",
+      "inputComponents": 10,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "TLS",
+      "inputComponents": 3,
+      "retainedComponents": 3,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "TGO",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "TON",
+      "inputComponents": 3,
+      "retainedComponents": 3,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "TTO",
+      "inputComponents": 2,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "TUN",
+      "inputComponents": 3,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "TUR",
+      "inputComponents": 3,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "TKM",
+      "inputComponents": 2,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "TUV",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "UGA",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "UKR",
+      "inputComponents": 2,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ARE",
+      "inputComponents": 5,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "GBR",
+      "inputComponents": 23,
+      "retainedComponents": 4,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "USA",
+      "inputComponents": 127,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "URY",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "UZB",
+      "inputComponents": 3,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "VUT",
+      "inputComponents": 14,
+      "retainedComponents": 14,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "VAT",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "VEN",
+      "inputComponents": 5,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "VNM",
+      "inputComponents": 8,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "YEM",
+      "inputComponents": 5,
+      "retainedComponents": 2,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ZMB",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    },
+    {
+      "iso3": "ZWE",
+      "inputComponents": 1,
+      "retainedComponents": 1,
+      "threshold": 0.005
+    }
+  ],
+  "naturalEarthSha256": "5FED433373581FA648920435F937D95F2D3C0200E067409C6478DCDF1B853139"
+}
