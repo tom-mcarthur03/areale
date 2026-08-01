@@ -55,7 +55,7 @@ export function HowToPlay({ open, onClose }: HowToPlayProps) {
         <details className="scoring-details">
           <summary>How scoring works</summary>
           <p>Percentage error: <code>p = |guess − target| ÷ target × 100</code></p>
-          <p>Ordinary score: <code>round(1000 × e<sup>−0.05p</sup>)</code>, from 0 to 1,000.</p>
+          <p>Ordinary score: <code>round(1000 × e<sup>−0.02p</sup>)</code>, from 0 to 1,000.</p>
         </details>
         <button className="button button-primary button-wide" type="button" onClick={onClose}>Got it</button>
       </section>

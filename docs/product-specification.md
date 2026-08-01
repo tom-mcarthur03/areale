@@ -168,9 +168,9 @@ For target area `A_t` and guessed area `A_g`, calculate percentage error:
 
 The ordinary score is:
 
-`round(1000 * exp(-0.05 * p))`
+`round(1000 * exp(-0.02 * p))`
 
-Clamp the displayed score to the integer range 0–1000.
+Calculate the percentage difference and exponential at full precision, then round the displayed and submitted per-round score to the nearest integer and clamp it to the range 0–1000.
 
 The closest possible answer is the eligible non-target country with the smallest absolute area difference:
 
@@ -386,7 +386,12 @@ Format approximately:
 
 Do not reveal country names or guesses.
 
-Choose and document sensible score bands for the five coloured round indicators.
+Use these score bands for the five coloured round indicators. They correspond approximately to fixed ordinary-answer percentage errors on the `0.02` curve:
+
+- 🟩 905–1,000: up to 5% error;
+- 🟨 741–904: over 5% and up to 15% error;
+- 🟧 497–740: over 15% and up to 35% error;
+- ⬛ 0–496: over 35% error.
 
 ## Required screens and interactions
 

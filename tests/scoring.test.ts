@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { countries, requireCountry } from "@/lib/countries";
 import {
   KM2_TO_MI2,
+  SCORE_DECAY_RATE,
   calculateRoundResult,
   closestCountries,
   km2ToMi2,
@@ -12,10 +13,12 @@ import type { Country } from "@/lib/types";
 
 describe("scoring", () => {
   it("implements the specified exponential curve", () => {
+    expect(SCORE_DECAY_RATE).toBe(0.02);
     expect(percentageError(100, 110)).toBeCloseTo(10);
     expect(ordinaryScore(100, 100)).toBe(1000);
-    expect(ordinaryScore(100, 110)).toBe(607);
-    expect(ordinaryScore(100, 200)).toBe(7);
+    expect(ordinaryScore(100, 110)).toBe(819);
+    expect(ordinaryScore(100, 200)).toBe(135);
+    expect(ordinaryScore(3, 4)).toBe(513);
   });
 
   it("awards 1,000 when the precomputed best answer is guessed", () => {

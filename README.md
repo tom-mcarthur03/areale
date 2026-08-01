@@ -21,6 +21,16 @@ The application uses Next.js 16 App Router, strict TypeScript, React 19, Supabas
 - Current and 31-day historical leaderboard views, Web Share/clipboard result sharing, responsive layout, reduced-motion support, and clear error/empty/loading states.
 - Supabase RLS schema, immutable stored Daily games, one-attempt database constraints, archive/cleanup function, and no browser-exposed database key.
 
+## Scoring
+
+For target land area `A_t` and guessed land area `A_g`, Areale calculates the absolute percentage difference at full precision:
+
+`p = abs(A_g - A_t) / A_t * 100`
+
+An ordinary answer scores `round(1000 * exp(-0.02 * p))`, clamped to the integer range 0–1,000. The closest possible valid non-target answer always overrides the curve and receives exactly 1,000 points, including every answer tied for closest. Per-round scores are calculated and rounded on the server before they are returned to the client or stored. A five-round Daily therefore has a maximum score of 5,000.
+
+Non-spoiling share results use bands tied to the new curve: 🟩 905–1,000 (approximately up to 5% error), 🟨 741–904 (up to 15%), 🟧 497–740 (up to 35%), and ⬛ 0–496 (over 35%).
+
 ## Repository structure
 
 ```text

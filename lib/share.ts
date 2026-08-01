@@ -1,9 +1,17 @@
+import { scoreFromPercentageDifference } from "@/lib/score-curve";
 import type { VerifiedRound } from "@/lib/types";
 
+// These thresholds match 5%, 15%, and 35% error on the 0.02 scoring curve.
+export const SHARE_SCORE_BANDS = {
+  excellent: scoreFromPercentageDifference(5),
+  good: scoreFromPercentageDifference(15),
+  fair: scoreFromPercentageDifference(35),
+} as const;
+
 export function scoreIndicator(score: number): string {
-  if (score >= 900) return "🟩";
-  if (score >= 700) return "🟨";
-  if (score >= 400) return "🟧";
+  if (score >= SHARE_SCORE_BANDS.excellent) return "🟩";
+  if (score >= SHARE_SCORE_BANDS.good) return "🟨";
+  if (score >= SHARE_SCORE_BANDS.fair) return "🟧";
   return "⬛";
 }
 

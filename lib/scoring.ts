@@ -1,7 +1,9 @@
 import { countryByIso3, requireCountry } from "@/lib/countries";
+import { scoreFromPercentageDifference } from "@/lib/score-curve";
 import type { Country, RoundResult } from "@/lib/types";
 
 export const KM2_TO_MI2 = 0.3861021585424458;
+export { MAX_ROUND_SCORE, SCORE_DECAY_RATE, scoreFromPercentageDifference } from "@/lib/score-curve";
 
 export function km2ToMi2(areaKm2: number): number {
   return areaKm2 * KM2_TO_MI2;
@@ -15,8 +17,7 @@ export function percentageError(targetAreaKm2: number, guessAreaKm2: number): nu
 }
 
 export function ordinaryScore(targetAreaKm2: number, guessAreaKm2: number): number {
-  const score = Math.round(1000 * Math.exp(-0.05 * percentageError(targetAreaKm2, guessAreaKm2)));
-  return Math.max(0, Math.min(1000, score));
+  return scoreFromPercentageDifference(percentageError(targetAreaKm2, guessAreaKm2));
 }
 
 export function closestCountries(target: Country, pool: Country[]): Country[] {
